@@ -1,20 +1,22 @@
-ï»¿# ê°Å¸Â¤â AgentKit WhatsApp Bot
+[![arckhe-whatsapp-agentkit — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-whatsapp-agentkit/)
+
+# 🤖 AgentKit WhatsApp Bot
 
 Bot do WhatsApp com IA da OpenAI usando a biblioteca [whatsapp-web.js](https://wwebjs.dev/).
 
-## ê¢ÅÂ¨ Funcionalidades
+## ✨ Funcionalidades
 
-- ê°Å¸Â¤â **Respostas automêÂ¡ticas** usando inteligêÂªncia artificial da OpenAI
-- ê°Å¸âÂ± **Interface WhatsApp** nativa atravêÂ©s do WhatsApp Web
-- ê°Å¸ââ **HistêÂ³rico de conversas** mantido por chat
-- ê°Å¸Å½Â¯ **Comandos especiais** para controle do bot
-- ê°Å¸âÂ **AutenticaêÂ§êÂ£o segura** com QR Code
-- ê°Å¸âÅ  **Logs detalhados** para monitoramento
-- ê°Å¸âºÂ¡ê¯Â¸Â **Tratamento de erros** robusto
+- 🤖 **Respostas automáticas** usando inteligência artificial da OpenAI
+- 📱 **Interface WhatsApp** nativa através do WhatsApp Web
+- 🔄 **Histórico de conversas** mantido por chat
+- 🎯 **Comandos especiais** para controle do bot
+- 🔐 **Autenticação segura** com QR Code
+- 📊 **Logs detalhados** para monitoramento
+- 🛡️ **Tratamento de erros** robusto
 
-## ê°Å¸Å¡â¬ InstalaêÂ§êÂ£o
+## 🚀 Instalação
 
-### PrêÂ©-requisitos
+### Pré-requisitos
 
 - Node.js 18+ 
 - NPM ou Yarn
@@ -22,13 +24,13 @@ Bot do WhatsApp com IA da OpenAI usando a biblioteca [whatsapp-web.js](https://w
 
 ### Passos
 
-1. **Clone o repositêÂ³rio:**
+1. **Clone o repositório:**
 ```bash
-git clone https://github.com/linnoff88-dev/whatsapp-agentkit
+git clone https://github.com/linnoff88-dev/arckhe-whatsapp-agentkit
 cd whatsapp-agentkit
 ```
 
-2. **Instale as dependêÂªncias:**
+2. **Instale as dependências:**
 ```bash
 npm install
 ```
@@ -46,28 +48,28 @@ WORFLOW_ID=seu_workflow_aqui
 npm run build
 ```
 
-## ê°Å¸Å½Â¯ Como Usar
+## 🎯 Como Usar
 
 ### Iniciar o Bot
 
-#### ê°Å¸ÂªÅ¸ Windows - Usando arquivos .bat (Recomendado)
+#### 🪟 Windows - Usando arquivos .bat (Recomendado)
 
 Basta dar duplo clique nos arquivos:
 
 - **`start_dev.bat`** - Inicia em modo desenvolvimento
-- **`start_prod.bat`** - Compila e inicia em modo produêÂ§êÂ£o
+- **`start_prod.bat`** - Compila e inicia em modo produção
 
-#### ê°Å¸âÂ» Via linha de comando
+#### 💻 Via linha de comando
 
 ```bash
 # Modo desenvolvimento (TypeScript)
 npm run dev
 
-# Modo produêÂ§êÂ£o (JavaScript compilado)
+# Modo produção (JavaScript compilado)
 npm start
 ```
 
-### Primeira ExecuêÂ§êÂ£o
+### Primeira Execução
 
 1. **Execute o bot:**
 ```bash
@@ -75,127 +77,127 @@ npm run dev
 ```
 
 2. **Escaneie o QR Code:**
-   - O bot exibirêÂ¡ um QR Code no terminal
+   - O bot exibirá um QR Code no terminal
    - Abra o WhatsApp no seu celular
-   - VêÂ¡ em ConfiguraêÂ§êÂµes > Dispositivos conectados
+   - Vá em Configurações > Dispositivos conectados
    - Toque em "Conectar um dispositivo"
    - Escaneie o QR Code
 
-3. **Pronto!** O bot estarêÂ¡ funcionando e responderêÂ¡ êÂ s mensagens
+3. **Pronto!** O bot estará funcionando e responderá às mensagens
 
-## ê°Å¸âÂ± Comandos DisponêÂ­veis
+## 📱 Comandos Disponíveis
 
-| Comando | DescriêÂ§êÂ£o |
+| Comando | Descrição |
 |---------|-----------|
 | `!help` ou `!ajuda` | Mostra a lista de comandos |
-| `!clear` ou `!limpar` | Limpa o histêÂ³rico da conversa |
+| `!clear` ou `!limpar` | Limpa o histórico da conversa |
 | `!status` | Mostra o status do bot |
-| `!ping` | Testa se o bot estêÂ¡ funcionando |
+| `!ping` | Testa se o bot está funcionando |
 
-## ê°Å¸âÂ§ ConfiguraêÂ§êÂ£o
+## 🔧 Configuração
 
-### VariêÂ¡veis de Ambiente
+### Variáveis de Ambiente
 
 Crie um arquivo `.env` na raiz do projeto:
 
 ```env
-# ConfiguraêÂ§êÂ£o da OpenAI
+# Configuração da OpenAI
 OPENAI_API_KEY=sua_chave_da_openai_aqui
 
-# ConfiguraêÂ§êÂ£o do Bot
+# Configuração do Bot
 BOT_NAME=AgentKit WhatsApp Bot
 BOT_DESCRIPTION=Bot do WhatsApp com IA da OpenAI
 
-# ConfiguraêÂ§êÂ£o do Ambiente
+# Configuração do Ambiente
 NODE_ENV=development
 ```
 
-### PersonalizaêÂ§êÂ£o
+### Personalização
 
 Edite o arquivo `config.ts` para personalizar:
 
 - **Modelo da OpenAI**: Altere o modelo usado
 - **Temperatura**: Controle a criatividade das respostas
-- **MêÂ¡ximo de tokens**: Limite o tamanho das respostas
-- **HistêÂ³rico**: Quantas mensagens manter na memêÂ³ria
+- **Máximo de tokens**: Limite o tamanho das respostas
+- **Histórico**: Quantas mensagens manter na memória
 
-## ê°Å¸âÂ Estrutura do Projeto
+## 📁 Estrutura do Projeto
 
 ```
 whatsapp-agentkit/
-ê¢âÅê¢ââ¬ê¢ââ¬ src/
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ bot.ts              # Bot principal do WhatsApp
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ openai-simple.ts    # IntegraêÂ§êÂ£o com a API da OpenAI
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ index.ts            # Arquivo de entrada
-ê¢âÅê¢ââ¬ê¢ââ¬ dist/                   # Arquivos compilados (gerado automaticamente)
-ê¢âÅê¢ââ¬ê¢ââ¬ session/                # SessêÂ£o do WhatsApp (gerado automaticamente)
-ê¢âÅê¢ââ¬ê¢ââ¬ start_dev.bat           # ê°Å¸ÂªÅ¸ Iniciar em modo desenvolvimento
-ê¢âÅê¢ââ¬ê¢ââ¬ start_prod.bat          # ê°Å¸ÂªÅ¸ Iniciar em modo produêÂ§êÂ£o
-ê¢âÅê¢ââ¬ê¢ââ¬ package.json            # DependêÂªncias e scripts
-ê¢âÅê¢ââ¬ê¢ââ¬ tsconfig.json           # ConfiguraêÂ§êÂ£o do TypeScript
-ê¢âÅê¢ââ¬ê¢ââ¬ .env.example            # Exemplo de variêÂ¡veis de ambiente
-ê¢âÅê¢ââ¬ê¢ââ¬ README.md               # Este arquivo
-ê¢ââê¢ââ¬ê¢ââ¬ RELATORIO_SISTEMA.md    # DocumentaêÂ§êÂ£o têÂ©cnica completa
+├── src/
+│   ├── bot.ts              # Bot principal do WhatsApp
+│   ├── openai-simple.ts    # Integração com a API da OpenAI
+│   └── index.ts            # Arquivo de entrada
+├── dist/                   # Arquivos compilados (gerado automaticamente)
+├── session/                # Sessão do WhatsApp (gerado automaticamente)
+├── start_dev.bat           # 🪟 Iniciar em modo desenvolvimento
+├── start_prod.bat          # 🪟 Iniciar em modo produção
+├── package.json            # Dependências e scripts
+├── tsconfig.json           # Configuração do TypeScript
+├── .env.example            # Exemplo de variáveis de ambiente
+├── README.md               # Este arquivo
+└── RELATORIO_SISTEMA.md    # Documentação técnica completa
 ```
 
-## ê°Å¸âºÂ ê¯Â¸Â Scripts DisponêÂ­veis
+## 🛠️ Scripts Disponíveis
 
 ```bash
 # Desenvolvimento
 npm run dev          # Executa em modo desenvolvimento
 
-# ProduêÂ§êÂ£o
+# Produção
 npm run build        # Compila TypeScript para JavaScript
-npm start           # Executa versêÂ£o compilada
+npm start           # Executa versão compilada
 
 # Testes
 npm test            # Executa testes (quando implementados)
 ```
 
-## ê°Å¸ââ SeguranêÂ§a
+## 🔒 Segurança
 
-- ê¢Åâ¦ **SessêÂ£o local**: Dados de autenticaêÂ§êÂ£o armazenados localmente
-- ê¢Åâ¦ **API Key segura**: Chave da OpenAI em variêÂ¡veis de ambiente
-- ê¢Åâ¦ **Logs controlados**: InformaêÂ§êÂµes sensêÂ­veis nêÂ£o sêÂ£o logadas
-- ê¢Åâ¦ **Tratamento de erros**: Falhas nêÂ£o expêÂµem dados internos
+- ✅ **Sessão local**: Dados de autenticação armazenados localmente
+- ✅ **API Key segura**: Chave da OpenAI em variáveis de ambiente
+- ✅ **Logs controlados**: Informações sensíveis não são logadas
+- ✅ **Tratamento de erros**: Falhas não expõem dados internos
 
-## ê°Å¸Ââº SoluêÂ§êÂ£o de Problemas
+## 🐛 Solução de Problemas
 
-### Bot nêÂ£o conecta
-- Verifique se o Node.js estêÂ¡ na versêÂ£o 18+
-- Confirme se a API Key da OpenAI estêÂ¡ correta
+### Bot não conecta
+- Verifique se o Node.js está na versão 18+
+- Confirme se a API Key da OpenAI está correta
 - Tente deletar a pasta `session/` e reconectar
 
-### QR Code nêÂ£o aparece
-- Verifique se o `qrcode-terminal` estêÂ¡ instalado
+### QR Code não aparece
+- Verifique se o `qrcode-terminal` está instalado
 - Execute `npm install` novamente
 
-### Respostas nêÂ£o funcionam
-- Confirme se a API Key da OpenAI tem crêÂ©ditos
-- Verifique os logs para erros especêÂ­ficos
-- Teste com `!ping` para verificar se o bot estêÂ¡ ativo
+### Respostas não funcionam
+- Confirme se a API Key da OpenAI tem créditos
+- Verifique os logs para erros específicos
+- Teste com `!ping` para verificar se o bot está ativo
 
-### Erro de compilaêÂ§êÂ£o
+### Erro de compilação
 - Execute `npm run build` para ver erros detalhados
-- Verifique se todas as dependêÂªncias estêÂ£o instaladas
+- Verifique se todas as dependências estão instaladas
 
-## ê°Å¸âÅ  Logs
+## 📊 Logs
 
 O bot gera logs detalhados para monitoramento:
 
 ```
-ê°Å¸Å¡â¬ Iniciando bot AgentKit WhatsApp...
-ê°Å¸âÂ± QR Code recebido! Escaneie com seu WhatsApp:
-ê¢Åâ¦ Cliente WhatsApp estêÂ¡ pronto!
-ê°Å¸Â¤â Bot AgentKit iniciado com sucesso!
-ê°Å¸âÂ± Aguardando mensagens...
-ê°Å¸âÂ± Mensagem recebida de JoêÂ£o: OlêÂ¡!
-ê°Å¸Â¤â Resposta enviada: OlêÂ¡! Como posso ajudêÂ¡-lo hoje?
+🚀 Iniciando bot AgentKit WhatsApp...
+📱 QR Code recebido! Escaneie com seu WhatsApp:
+✅ Cliente WhatsApp está pronto!
+🤖 Bot AgentKit iniciado com sucesso!
+📱 Aguardando mensagens...
+📱 Mensagem recebida de João: Olá!
+🤖 Resposta enviada: Olá! Como posso ajudá-lo hoje?
 ```
 
-## ê°Å¸Â¤â Desenvolvimento com IA
+## 🤖 Desenvolvimento com IA
 
-Este projeto foi desenvolvido com assistêÂªncia de IA e pode ser facilmente melhorado usando:
+Este projeto foi desenvolvido com assistência de IA e pode ser facilmente melhorado usando:
 
 ### Claude Code
 Ferramenta oficial da Anthropic para desenvolvimento assistido por IA.
@@ -208,12 +210,12 @@ npm install -g @anthropic/claude-code
 # https://marketplace.visualstudio.com/items?itemName=Anthropic.claude-code
 ```
 
-**Comandos êÂºteis com Claude Code:**
-- `/help` - Ajuda sobre comandos disponêÂ­veis
-- `/review` - Revisar cêÂ³digo
+**Comandos úteis com Claude Code:**
+- `/help` - Ajuda sobre comandos disponíveis
+- `/review` - Revisar código
 - `/optimize` - Otimizar performance
 - `/test` - Gerar testes automatizados
-- `/docs` - Gerar documentaêÂ§êÂ£o
+- `/docs` - Gerar documentação
 
 ### GitHub Copilot
 Alternativa para desenvolvimento assistido por IA.
@@ -223,53 +225,53 @@ Alternativa para desenvolvimento assistido por IA.
 # https://marketplace.visualstudio.com/items?itemName=GitHub.copilot
 ```
 
-### ê°Å¸âÂ¡ Dicas para usar IA no projeto:
+### 💡 Dicas para usar IA no projeto:
 
 1. **Adicionar novas funcionalidades**
    ```
-   "Adicione suporte para mensagens de êÂ¡udio"
-   "Implemente rate limiting por usuêÂ¡rio"
+   "Adicione suporte para mensagens de áudio"
+   "Implemente rate limiting por usuário"
    ```
 
-2. **Melhorar cêÂ³digo existente**
+2. **Melhorar código existente**
    ```
-   "Otimize o gerenciamento de histêÂ³rico"
-   "Adicione testes unitêÂ¡rios para bot.ts"
+   "Otimize o gerenciamento de histórico"
+   "Adicione testes unitários para bot.ts"
    ```
 
 3. **Debugar problemas**
    ```
-   "Por que o bot nêÂ£o estêÂ¡ respondendo em grupos?"
+   "Por que o bot não está respondendo em grupos?"
    "Como posso reduzir o uso de tokens da OpenAI?"
    ```
 
-4. **DocumentaêÂ§êÂ£o**
+4. **Documentação**
    ```
-   "Gere documentaêÂ§êÂ£o JSDoc para todas as funêÂ§êÂµes"
-   "Crie um guia de contribuiêÂ§êÂ£o"
+   "Gere documentação JSDoc para todas as funções"
+   "Crie um guia de contribuição"
    ```
 
-## ê°Å¸Â¤Â ContribuiêÂ§êÂ£o
+## 🤝 Contribuição
 
 1. Fork o projeto
 2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
-3. Commit suas mudanêÂ§as (`git commit -m 'Add some AmazingFeature'`)
+3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
 4. Push para a branch (`git push origin feature/AmazingFeature`)
 5. Abra um Pull Request
 
 **Dica:** Use Claude Code ou GitHub Copilot para acelerar o desenvolvimento!
 
-## ê°Å¸ââ LicenêÂ§a
+## 📄 Licença
 
-Este projeto estêÂ¡ sob a licenêÂ§a MIT. Veja o arquivo `LICENSE` para mais detalhes.
+Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalhes.
 
-## ê°Å¸â¢Â Agradecimentos
+## 🙏 Agradecimentos
 
-- [whatsapp-web.js](https://wwebjs.dev/) - Biblioteca para integraêÂ§êÂ£o com WhatsApp
-- [OpenAI](https://openai.com/) - API de inteligêÂªncia artificial
-- [qrcode-terminal](https://www.npmjs.com/package/qrcode-terminal) - GeraêÂ§êÂ£o de QR Code no terminal
+- [whatsapp-web.js](https://wwebjs.dev/) - Biblioteca para integração com WhatsApp
+- [OpenAI](https://openai.com/) - API de inteligência artificial
+- [qrcode-terminal](https://www.npmjs.com/package/qrcode-terminal) - Geração de QR Code no terminal
 
-## ê°Å¸âÅ¾ Suporte
+## 📞 Suporte
 
 Para suporte, abra uma issue no GitHub ou entre em contato:
 
@@ -279,8 +281,4 @@ Para suporte, abra uma issue no GitHub ou entre em contato:
 
 ---
 
-**Desenvolvido com ê¢ÂÂ¤ê¯Â¸Â pela equipe AgentKit**
-
----
-
-Projeto  - ARCKHÉe
+**Desenvolvido com ❤️ pela equipe AgentKit**

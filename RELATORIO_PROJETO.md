@@ -3,7 +3,7 @@
 **Data:** 13 de Outubro de 2025
 **Versêo:** 1.0.0
 **Autor:** AgentKit Team
-**Repositório:** [github.com/linnoff88-dev/whatsapp-agentkit](https://github.com/linnoff88-dev/whatsapp-agentkit)
+**Repositório:** [github.com/linnoff88-dev/arckhe-whatsapp-agentkit](https://github.com/linnoff88-dev/arckhe-whatsapp-agentkit)
 
 ---
 
@@ -39,7 +39,7 @@ O **AgentKit WhatsApp Bot** é uma soluçêo completa de automaçêo para WhatsA
 ### Estrutura de Arquivos
 
 ```
-whatsapp-agentkit/
+arckhe-whatsapp-agentkit/
 ├── 📁 src/                          # Código fonte
 │   ├── bot.ts                       # Lógica principal (233 linhas)
 │   ├── openai-simple.ts             # Integraçêo OpenAI (190 linhas)
@@ -631,9 +631,9 @@ describe('Bot Tests', () => {
 
 ### Repositório
 
-**GitHub:** [github.com/linnoff88-dev/whatsapp-agentkit](https://github.com/linnoff88-dev/whatsapp-agentkit)
+**GitHub:** [github.com/linnoff88-dev/arckhe-whatsapp-agentkit](https://github.com/linnoff88-dev/arckhe-whatsapp-agentkit)
 
-**Issues:** [github.com/linnoff88-dev/whatsapp-agentkit/issues](https://github.com/linnoff88-dev/whatsapp-agentkit/issues)
+**Issues:** [github.com/linnoff88-dev/arckhe-whatsapp-agentkit/issues](https://github.com/linnoff88-dev/arckhe-whatsapp-agentkit/issues)
 
 ### Contribuições
 
