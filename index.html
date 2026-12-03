@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-whatsapp-agentkit — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-whatsapp-agentkit/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-whatsapp-agentkit</h1><p>Bot do WhatsApp com IA da OpenAI usando a biblioteca [whatsapp-web.js](https://wwebjs.dev/).</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-whatsapp-agentkit/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-whatsapp-agentkit/guia/">Guia</a></div>
+<div class="wrap">
+<p><a href="capa/capa.png">![arckhe-whatsapp-agentkit — ARCKHÉ AI</a>](https://linnoff88-dev.github.io/arckhe-whatsapp-agentkit/)</p>
+<h1>🤖 AgentKit WhatsApp Bot</h1>
+<p>Bot do WhatsApp com IA da OpenAI usando a biblioteca <a href="https://wwebjs.dev/">whatsapp-web.js</a>.</p>
+<h2>✨ Funcionalidades</h2>
+<ul>
+<li>🤖 <strong>Respostas automáticas</strong> usando inteligência artificial da OpenAI</li>
+<li>📱 <strong>Interface WhatsApp</strong> nativa através do WhatsApp Web</li>
+<li>🔄 <strong>Histórico de conversas</strong> mantido por chat</li>
+<li>🎯 <strong>Comandos especiais</strong> para controle do bot</li>
+<li>🔐 <strong>Autenticação segura</strong> com QR Code</li>
+<li>📊 <strong>Logs detalhados</strong> para monitoramento</li>
+<li>🛡️ <strong>Tratamento de erros</strong> robusto</li>
+</ul>
+<h2>🚀 Instalação</h2>
+<h3>Pré-requisitos</h3>
+<ul>
+<li>Node.js 18+</li>
+<li>NPM ou Yarn</li>
+<li>Conta OpenAI com API Key</li>
+</ul>
+<h3>Passos</h3>
+<p>1. <strong>Clone o repositório:</strong></p>
+<pre>
+git clone https://github.com/linnoff88-dev/arckhe-whatsapp-agentkit
+cd whatsapp-agentkit
+</pre>
+<p>2. <strong>Instale as dependências:</strong></p>
+<pre>
+npm install
+</pre>
+<p>3. <strong>Configure a API Key da OpenAI:</strong></p>
+<ul>
+<li>Crie um arquivo <code>.env</code> na raiz do projeto</li>
+<li>Adicione sua chave da OpenAI:</li>
+</ul>
+<pre>
+OPENAI_API_KEY=sua_chave_da_openai_aqui
+WORFLOW_ID=seu_workflow_aqui
+</pre>
+<p>4. <strong>Compile o TypeScript:</strong></p>
+<pre>
+npm run build
+</pre>
+<h2>🎯 Como Usar</h2>
+<h3>Iniciar o Bot</h3>
+<h3>🪟 Windows - Usando arquivos .bat (Recomendado)</h3>
+<p>Basta dar duplo clique nos arquivos:</p>
+<ul>
+<li><strong><code>start_dev.bat</code></strong> - Inicia em modo desenvolvimento</li>
+<li><strong><code>start_prod.bat</code></strong> - Compila e inicia em modo produção</li>
+</ul>
+<h3>💻 Via linha de comando</h3>
+<pre>
+# Modo desenvolvimento (TypeScript)
+npm run dev
+
+# Modo produção (JavaScript compilado)
+npm start
+</pre>
+<h3>Primeira Execução</h3>
+<p>1. <strong>Execute o bot:</strong></p>
+<pre>
+npm run dev
+</pre>
+<p>2. <strong>Escaneie o QR Code:</strong></p>
+<ul>
+<li>O bot exibirá um QR Code no terminal</li>
+<li>Abra o WhatsApp no seu celular</li>
+<li>Vá em Configurações > Dispositivos conectados</li>
+<li>Toque em "Conectar um dispositivo"</li>
+<li>Escaneie o QR Code</li>
+</ul>
+<p>3. <strong>Pronto!</strong> O bot estará funcionando e responderá às mensagens</p>
+<h2>📱 Comandos Disponíveis</h2>
+<table>
+<tr><th>Comando</th><th>Descrição</th></tr>
+<tr><th>`!help` ou `!ajuda`</th><th>Mostra a lista de comandos</th></tr>
+<tr><th>`!clear` ou `!limpar`</th><th>Limpa o histórico da conversa</th></tr>
+<tr><th>`!status`</th><th>Mostra o status do bot</th></tr>
+<tr><th>`!ping`</th><th>Testa se o bot está funcionando</th></tr>
+</table>
+<h2>🔧 Configuração</h2>
+<h3>Variáveis de Ambiente</h3>
+<p>Crie um arquivo <code>.env</code> na raiz do projeto:</p>
+<pre>
+# Configuração da OpenAI
+OPENAI_API_KEY=sua_chave_da_openai_aqui
+
+# Configuração do Bot
+BOT_NAME=AgentKit WhatsApp Bot
+BOT_DESCRIPTION=Bot do WhatsApp com IA da OpenAI
+
+# Configuração do Ambiente
+NODE_ENV=development
+</pre>
+<h3>Personalização</h3>
+<p>Edite o arquivo <code>config.ts</code> para personalizar:</p>
+<ul>
+<li><strong>Modelo da OpenAI</strong>: Altere o modelo usado</li>
+<li><strong>Temperatura</strong>: Controle a criatividade das respostas</li>
+<li><strong>Máximo de tokens</strong>: Limite o tamanho das respostas</li>
+<li><strong>Histórico</strong>: Quantas mensagens manter na memória</li>
+</ul>
+<h2>📁 Estrutura do Projeto</h2>
+<pre>
+whatsapp-agentkit/
+├── src/
+│   ├── bot.ts              # Bot principal do WhatsApp
+│   ├── openai-simple.ts    # Integração com a API da OpenAI
+│   └── index.ts            # Arquivo de entrada
+├── dist/                   # Arquivos compilados (gerado automaticamente)
+├── session/                # Sessão do WhatsApp (gerado automaticamente)
+├── start_dev.bat           # 🪟 Iniciar em modo desenvolvimento
+├── start_prod.bat          # 🪟 Iniciar em modo produção
+├── package.json            # Dependências e scripts
+├── tsconfig.json           # Configuração do TypeScript
+├── .env.example            # Exemplo de variáveis de ambiente
+├── README.md               # Este arquivo
+└── RELATORIO_SISTEMA.md    # Documentação técnica completa
+</pre>
+<h2>🛠️ Scripts Disponíveis</h2>
+<pre>
+# Desenvolvimento
+npm run dev          # Executa em modo desenvolvimento
+
+# Produção
+npm run build        # Compila TypeScript para JavaScript
+npm start           # Executa versão compilada
+
+# Testes
+npm test            # Executa testes (quando implementados)
+</pre>
+<h2>🔒 Segurança</h2>
+<ul>
+<li>✅ <strong>Sessão local</strong>: Dados de autenticação armazenados localmente</li>
+<li>✅ <strong>API Key segura</strong>: Chave da OpenAI em variáveis de ambiente</li>
+<li>✅ <strong>Logs controlados</strong>: Informações sensíveis não são logadas</li>
+<li>✅ <strong>Tratamento de erros</strong>: Falhas não expõem dados internos</li>
+</ul>
+<h2>🐛 Solução de Problemas</h2>
+<h3>Bot não conecta</h3>
+<ul>
+<li>Verifique se o Node.js está na versão 18+</li>
+<li>Confirme se a API Key da OpenAI está correta</li>
+<li>Tente deletar a pasta <code>session/</code> e reconectar</li>
+</ul>
+<h3>QR Code não aparece</h3>
+<ul>
+<li>Verifique se o <code>qrcode-terminal</code> está instalado</li>
+<li>Execute <code>npm install</code> novamente</li>
+</ul>
+<h3>Respostas não funcionam</h3>
+<ul>
+<li>Confirme se a API Key da OpenAI tem créditos</li>
+<li>Verifique os logs para erros específicos</li>
+<li>Teste com <code>!ping</code> para verificar se o bot está ativo</li>
+</ul>
+<h3>Erro de compilação</h3>
+<ul>
+<li>Execute <code>npm run build</code> para ver erros detalhados</li>
+<li>Verifique se todas as dependências estão instaladas</li>
+</ul>
+<h2>📊 Logs</h2>
+<p>O bot gera logs detalhados para monitoramento:</p>
+<pre>
+🚀 Iniciando bot AgentKit WhatsApp...
+📱 QR Code recebido! Escaneie com seu WhatsApp:
+✅ Cliente WhatsApp está pronto!
+🤖 Bot AgentKit iniciado com sucesso!
+📱 Aguardando mensagens...
+📱 Mensagem recebida de João: Olá!
+🤖 Resposta enviada: Olá! Como posso ajudá-lo hoje?
+</pre>
+<h2>🤖 Desenvolvimento com IA</h2>
+<p>Este projeto foi desenvolvido com assistência de IA e pode ser facilmente melhorado usando:</p>
+<h3>Claude Code</h3>
+<p>Ferramenta oficial da Anthropic para desenvolvimento assistido por IA.</p>
+<pre>
+# Instale o Claude Code
+npm install -g @anthropic/claude-code
+
+# Ou use via VS Code Extension
+# https://marketplace.visualstudio.com/items?itemName=Anthropic.claude-code
+</pre>
+<p><strong>Comandos úteis com Claude Code:</strong></p>
+<ul>
+<li><code>/help</code> - Ajuda sobre comandos disponíveis</li>
+<li><code>/review</code> - Revisar código</li>
+<li><code>/optimize</code> - Otimizar performance</li>
+<li><code>/test</code> - Gerar testes automatizados</li>
+<li><code>/docs</code> - Gerar documentação</li>
+</ul>
+<h3>GitHub Copilot</h3>
+<p>Alternativa para desenvolvimento assistido por IA.</p>
+<pre>
+# Use via VS Code Extension
+# https://marketplace.visualstudio.com/items?itemName=GitHub.copilot
+</pre>
+<h3>💡 Dicas para usar IA no projeto:</h3>
+<p>1. <strong>Adicionar novas funcionalidades</strong></p>
+<pre>
+   &quot;Adicione suporte para mensagens de áudio&quot;
+   &quot;Implemente rate limiting por usuário&quot;
+</pre>
+<p>2. <strong>Melhorar código existente</strong></p>
+<pre>
+   &quot;Otimize o gerenciamento de histórico&quot;
+   &quot;Adicione testes unitários para bot.ts&quot;
+</pre>
+<p>3. <strong>Debugar problemas</strong></p>
+<pre>
+   &quot;Por que o bot não está respondendo em grupos?&quot;
+   &quot;Como posso reduzir o uso de tokens da OpenAI?&quot;
+</pre>
+<p>4. <strong>Documentação</strong></p>
+<pre>
+   &quot;Gere documentação JSDoc para todas as funções&quot;
+   &quot;Crie um guia de contribuição&quot;
+</pre>
+<h2>🤝 Contribuição</h2>
+<p>1. Fork o projeto</p>
+<p>2. Crie uma branch para sua feature (<code>git checkout -b feature/AmazingFeature</code>)</p>
+<p>3. Commit suas mudanças (<code>git commit -m 'Add some AmazingFeature'</code>)</p>
+<p>4. Push para a branch (<code>git push origin feature/AmazingFeature</code>)</p>
+<p>5. Abra um Pull Request</p>
+<p><strong>Dica:</strong> Use Claude Code ou GitHub Copilot para acelerar o desenvolvimento!</p>
+<h2>📄 Licença</h2>
+<p>Este projeto está sob a licença MIT. Veja o arquivo <code>LICENSE</code> para mais detalhes.</p>
+<h2>🙏 Agradecimentos</h2>
+<ul>
+<li><a href="https://wwebjs.dev/">whatsapp-web.js</a> - Biblioteca para integração com WhatsApp</li>
+<li><a href="https://openai.com/">OpenAI</a> - API de inteligência artificial</li>
+<li><a href="https://www.npmjs.com/package/qrcode-terminal">qrcode-terminal</a> - Geração de QR Code no terminal</li>
+</ul>
+<h2>📞 Suporte</h2>
+<p>Para suporte, abra uma issue no GitHub ou entre em contato:</p>
+<ul>
+<li><strong>GitHub Issues</strong>: [Link para issues]</li>
+<li><strong>Email</strong>: suporte@agentkit.com.br</li>
+<li><strong>Discord</strong>: [Link do servidor]</li>
+</ul>
+<p>---</p>
+<p><strong>Desenvolvido com ❤️ pela equipe AgentKit</strong></p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-whatsapp-agentkit">arckhe-whatsapp-agentkit</a></div>
+</body>
+</html>
