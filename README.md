@@ -1,4 +1,4 @@
-[![arckhe-whatsapp-agentkit — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-whatsapp-agentkit/)
+[![arckhe-whatsapp-agentkit — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-whatsapp-agentkit/guia/)
 
 # 🤖 AgentKit WhatsApp Bot
 
